@@ -5,6 +5,7 @@ namespace Tests\Feature;
 use App\Services\AIServiceFactory;
 use App\Services\ClaudeService;
 use App\Services\GeminiService;
+use App\Services\GroqService;
 use Tests\TestCase;
 
 class AIServiceFactoryTest extends TestCase
@@ -28,6 +29,16 @@ class AIServiceFactoryTest extends TestCase
         $this->assertInstanceOf(GeminiService::class, $service);
     }
 
+    public function test_factory_returns_groq_service_when_provider_is_groq(): void
+    {
+        $this->app['config']->set('services.ai_provider', 'groq');
+        $this->app['config']->set('services.groq.api_key', 'test-key');
+
+        $service = AIServiceFactory::make();
+
+        $this->assertInstanceOf(GroqService::class, $service);
+    }
+
     public function test_factory_throws_exception_for_unknown_provider(): void
     {
         $this->app['config']->set('services.ai_provider', 'unknown');
@@ -44,6 +55,7 @@ class AIServiceFactoryTest extends TestCase
 
         $this->assertContains('claude', $providers);
         $this->assertContains('gemini', $providers);
+        $this->assertContains('groq', $providers);
     }
 
     public function test_is_provider_available_returns_true_for_valid_provider(): void

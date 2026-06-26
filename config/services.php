@@ -73,13 +73,20 @@ return [
         'model'   => env('GEMINI_MODEL', 'gemini-3-flash-preview'),
     ],
 
+    'groq' => [
+        'api_key'  => env('GROQ_API_KEY'),
+        'base_url' => env('GROQ_API_BASE_URL', 'https://api.groq.com/openai/v1'),
+        'model'    => env('GROQ_MODEL', 'llama-3.3-70b-versatile'),
+        'timeout'  => env('GROQ_TIMEOUT', 60),
+    ],
+
     /*
     |--------------------------------------------------------------------------
     | AI Service Provider Selection
     |--------------------------------------------------------------------------
-    | Choose which AI provider to use: 'claude' or 'gemini'
+    | Choose which AI provider to use: 'claude', 'gemini', or 'groq'
     |
-    | AI_PROVIDER          — 'claude' (default) or 'gemini'
+    | AI_PROVIDER          — 'claude' (default), 'gemini', or 'groq'
     */
     'ai_provider' => env('AI_PROVIDER', 'claude'),
 

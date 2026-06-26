@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Services\GroqService;
 use RuntimeException;
 
 class AIServiceFactory
@@ -9,13 +10,14 @@ class AIServiceFactory
     /**
      * Get the appropriate AI service based on configuration.
      */
-    public static function make(): ClaudeService|GeminiService
+    public static function make(): ClaudeService|GeminiService|GroqService
     {
         $provider = config('services.ai_provider', 'claude');
 
         return match ($provider) {
             'claude' => app(ClaudeService::class),
             'gemini' => app(GeminiService::class),
+            'groq'   => app(GroqService::class),
             default => throw new RuntimeException("Unknown AI provider: {$provider}"),
         };
     }
@@ -25,7 +27,7 @@ class AIServiceFactory
      */
     public static function availableProviders(): array
     {
-        return ['claude', 'gemini'];
+        return ['claude', 'gemini', 'groq'];
     }
 
     /**

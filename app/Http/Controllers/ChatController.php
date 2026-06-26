@@ -65,7 +65,7 @@ class ChatController extends Controller
     {
         $provider = request()->input('ai_provider', 'claude');
 
-        if (!in_array($provider, ['claude', 'gemini'])) {
+        if (!in_array($provider, ['claude', 'gemini', 'groq'])) {
             $provider = 'claude';
         }
 
@@ -205,7 +205,7 @@ class ChatController extends Controller
 
         $provider = request()->input('ai_provider');
 
-        if (!in_array($provider, ['claude', 'gemini'])) {
+        if (!in_array($provider, ['claude', 'gemini', 'groq'])) {
             return response()->json(['error' => 'Invalid provider.'], 422);
         }
 
@@ -226,6 +226,7 @@ class ChatController extends Controller
         return match ($provider) {
             'claude' => app(\App\Services\ClaudeService::class),
             'gemini' => app(\App\Services\GeminiService::class),
+            'groq'   => app(\App\Services\GroqService::class),
             default  => app(\App\Services\ClaudeService::class),
         };
     }

@@ -41,7 +41,7 @@ class AuthenticatedSessionController extends Controller
 
         AuditService::log('user.login', 'User logged in successfully', Auth::user());
 
-        return redirect()->intended(route('chat.index', absolute: false));
+        return redirect('/');
     }
 
     /**

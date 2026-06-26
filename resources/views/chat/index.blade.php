@@ -20,87 +20,87 @@
     <style>
         :root,
         html[data-theme="dark"] {
-            --bg-primary: #0a0a0f;
-            --bg-secondary: #111118;
-            --bg-sidebar: #0d0d14;
-            --glass: rgba(255,255,255,0.04);
-            --glass-border: rgba(255,255,255,0.08);
-            --accent: #7c3aed;
-            --accent-glow: rgba(124,58,237,0.35);
-            --accent-light: #a78bfa;
-            --text-primary: #f1f0ff;
-            --text-secondary: #9994b3;
-            --text-muted: #5f5a78;
-            --user-bubble: linear-gradient(135deg, #7c3aed, #5b21b6);
+            --bg-primary: #1c1c1c;
+            --bg-secondary: #242424;
+            --bg-sidebar: #181818;
+            --glass: rgba(255,255,255,0.05);
+            --glass-border: rgba(255,255,255,0.1);
+            --accent: #6b7280;
+            --accent-glow: rgba(107,114,128,0.3);
+            --accent-light: #9ca3af;
+            --text-primary: #f3f4f6;
+            --text-secondary: #9ca3af;
+            --text-muted: #6b7280;
+            --user-bubble: linear-gradient(135deg, #374151, #1f2937);
             --ai-bubble: rgba(255,255,255,0.05);
-            --scrollbar-thumb: rgba(124,58,237,0.4);
-            --modal-bg: #111118;
-            --code-bg: rgba(0,0,0,0.6);
-            --header-area-bg: rgba(10,10,15,0.85);
-            --body-gradient: radial-gradient(ellipse 80% 60% at 50% -20%, rgba(124,58,237,0.12) 0%, transparent 70%);
+            --scrollbar-thumb: rgba(107,114,128,0.35);
+            --modal-bg: #242424;
+            --code-bg: rgba(0,0,0,0.55);
+            --header-area-bg: rgba(24,24,24,0.9);
+            --body-gradient: none;
         }
 
         html[data-theme="light"] {
-            --bg-primary: #f5f3ff;
-            --bg-secondary: #ede9ff;
-            --bg-sidebar: #e8e2ff;
+            --bg-primary: #faf7f2;
+            --bg-secondary: #f2ece0;
+            --bg-sidebar: #ece4d5;
             --glass: rgba(0,0,0,0.04);
-            --glass-border: rgba(0,0,0,0.1);
-            --accent: #7c3aed;
-            --accent-glow: rgba(124,58,237,0.15);
-            --accent-light: #6d28d9;
-            --text-primary: #1a1228;
-            --text-secondary: #4b4070;
-            --text-muted: #8b7fb0;
-            --user-bubble: linear-gradient(135deg, #7c3aed, #5b21b6);
-            --ai-bubble: rgba(0,0,0,0.05);
-            --scrollbar-thumb: rgba(124,58,237,0.25);
-            --modal-bg: #ffffff;
-            --code-bg: #1e1b2e;
-            --header-area-bg: rgba(240,236,255,0.92);
-            --body-gradient: radial-gradient(ellipse 80% 60% at 50% -20%, rgba(124,58,237,0.08) 0%, transparent 70%);
+            --glass-border: rgba(0,0,0,0.08);
+            --accent: #78716c;
+            --accent-glow: rgba(120,113,108,0.2);
+            --accent-light: #57534e;
+            --text-primary: #1c1917;
+            --text-secondary: #44403c;
+            --text-muted: #78716c;
+            --user-bubble: linear-gradient(135deg, #78716c, #57534e);
+            --ai-bubble: rgba(0,0,0,0.04);
+            --scrollbar-thumb: rgba(120,113,108,0.25);
+            --modal-bg: #faf7f2;
+            --code-bg: #292524;
+            --header-area-bg: rgba(236,228,213,0.92);
+            --body-gradient: radial-gradient(ellipse 80% 60% at 50% -20%, rgba(120,113,108,0.06) 0%, transparent 70%);
         }
 
         html[data-theme="midnight"] {
-            --bg-primary: #000000;
-            --bg-secondary: #060608;
-            --bg-sidebar: #030305;
-            --glass: rgba(255,255,255,0.03);
-            --glass-border: rgba(255,255,255,0.06);
-            --accent: #8b5cf6;
-            --accent-glow: rgba(139,92,246,0.45);
-            --accent-light: #c4b5fd;
-            --text-primary: #f0ebff;
-            --text-secondary: #7c71a5;
-            --text-muted: #3d3558;
-            --user-bubble: linear-gradient(135deg, #8b5cf6, #6d28d9);
-            --ai-bubble: rgba(255,255,255,0.03);
-            --scrollbar-thumb: rgba(139,92,246,0.35);
-            --modal-bg: #0a0a12;
-            --code-bg: rgba(0,0,0,0.85);
-            --header-area-bg: rgba(0,0,0,0.9);
-            --body-gradient: radial-gradient(ellipse 80% 60% at 50% -20%, rgba(139,92,246,0.15) 0%, transparent 70%);
+            --bg-primary: #0c1410;
+            --bg-secondary: #111a14;
+            --bg-sidebar: #091209;
+            --glass: rgba(255,255,255,0.04);
+            --glass-border: rgba(100,160,90,0.12);
+            --accent: #4a7c59;
+            --accent-glow: rgba(74,124,89,0.3);
+            --accent-light: #7fba6e;
+            --text-primary: #e6f4e0;
+            --text-secondary: #6aaa5a;
+            --text-muted: #3d6645;
+            --user-bubble: linear-gradient(135deg, #2d6a4f, #1b4332);
+            --ai-bubble: rgba(255,255,255,0.04);
+            --scrollbar-thumb: rgba(74,124,89,0.35);
+            --modal-bg: #111a14;
+            --code-bg: rgba(0,0,0,0.65);
+            --header-area-bg: rgba(9,18,9,0.9);
+            --body-gradient: radial-gradient(ellipse 80% 60% at 50% -20%, rgba(74,124,89,0.1) 0%, transparent 70%);
         }
 
         html[data-theme="ocean"] {
-            --bg-primary: #070e1c;
-            --bg-secondary: #0b1428;
-            --bg-sidebar: #060c18;
-            --glass: rgba(255,255,255,0.04);
-            --glass-border: rgba(56,189,248,0.12);
-            --accent: #0ea5e9;
-            --accent-glow: rgba(14,165,233,0.35);
-            --accent-light: #38bdf8;
-            --text-primary: #e0f2ff;
-            --text-secondary: #6ea8c8;
-            --text-muted: #2e5a72;
-            --user-bubble: linear-gradient(135deg, #0ea5e9, #0369a1);
+            --bg-primary: #1a1309;
+            --bg-secondary: #211809;
+            --bg-sidebar: #160f05;
+            --glass: rgba(255,255,255,0.05);
+            --glass-border: rgba(200,165,110,0.12);
+            --accent: #b07d4a;
+            --accent-glow: rgba(176,125,74,0.3);
+            --accent-light: #d4a574;
+            --text-primary: #f5e8d5;
+            --text-secondary: #c09060;
+            --text-muted: #7a5c38;
+            --user-bubble: linear-gradient(135deg, #b07d4a, #8b5e2e);
             --ai-bubble: rgba(255,255,255,0.04);
-            --scrollbar-thumb: rgba(14,165,233,0.35);
-            --modal-bg: #0b1428;
-            --code-bg: rgba(0,0,0,0.6);
-            --header-area-bg: rgba(7,14,28,0.88);
-            --body-gradient: radial-gradient(ellipse 80% 60% at 50% -20%, rgba(14,165,233,0.12) 0%, transparent 70%);
+            --scrollbar-thumb: rgba(176,125,74,0.35);
+            --modal-bg: #221809;
+            --code-bg: rgba(0,0,0,0.55);
+            --header-area-bg: rgba(22,15,5,0.9);
+            --body-gradient: radial-gradient(ellipse 80% 60% at 50% -20%, rgba(176,125,74,0.1) 0%, transparent 70%);
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -893,6 +893,12 @@
             color: #6ee7b7;
         }
 
+        .model-pill.active-groq {
+            background: rgba(249,115,22,0.15);
+            border-color: rgba(249,115,22,0.4);
+            color: #fb923c;
+        }
+
         .model-pill.switching {
             opacity: 0.5;
             pointer-events: none;
@@ -1032,6 +1038,7 @@
 
         .badge-claude { background: rgba(124,58,237,0.2); color: #a78bfa; border: 1px solid rgba(124,58,237,0.25); }
         .badge-gemini { background: rgba(16,185,129,0.15); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.25); }
+        .badge-groq { background: rgba(249,115,22,0.15); color: #fb923c; border: 1px solid rgba(249,115,22,0.25); }
 
         /* Error toast */
         .error-toast {
@@ -1059,13 +1066,13 @@
         }
 
         html[data-theme="light"] .msg-bubble code:not(pre code) {
-            background: rgba(124,58,237,0.12);
-            color: #6d28d9;
-            border-color: rgba(124,58,237,0.2);
+            background: rgba(120,113,108,0.1);
+            color: #44403c;
+            border-color: rgba(120,113,108,0.2);
         }
 
         html[data-theme="light"] .msg-bubble pre code {
-            color: #e0d7ff;
+            color: #e8e0d5;
         }
 
         html[data-theme="light"] .error-toast {
@@ -1116,12 +1123,12 @@
             box-shadow: 0 0 0 2px var(--accent-glow);
         }
 
-        .theme-swatch[data-swatch="dark"]     { background: #0a0a0f; }
-        .theme-swatch[data-swatch="light"]    { background: linear-gradient(135deg, #f5f3ff, #c4b5fd); }
-        .theme-swatch[data-swatch="midnight"] { background: #000000; border-color: rgba(255,255,255,0.15); }
-        .theme-swatch[data-swatch="ocean"]    { background: linear-gradient(135deg, #070e1c, #0ea5e9); }
+        .theme-swatch[data-swatch="dark"]     { background: #1c1c1c; }
+        .theme-swatch[data-swatch="light"]    { background: linear-gradient(135deg, #faf7f2, #ece4d5); }
+        .theme-swatch[data-swatch="midnight"] { background: linear-gradient(135deg, #0c1410, #2d6a4f); }
+        .theme-swatch[data-swatch="ocean"]    { background: linear-gradient(135deg, #1a1309, #b07d4a); }
 
-        .theme-swatch[data-swatch="midnight"].active { border-color: #c4b5fd; }
+        .theme-swatch[data-swatch="midnight"].active { border-color: #7fba6e; }
 
         @media (max-width: 768px) {
             .sidebar { display: none; }
@@ -1443,18 +1450,28 @@
     <aside class="sidebar">
         <div class="theme-palette">
             <span class="theme-palette-label">Theme</span>
-            <div class="theme-swatch active" data-swatch="dark"    onclick="setTheme('dark')"     title="Dark"></div>
-            <div class="theme-swatch"        data-swatch="light"   onclick="setTheme('light')"    title="Light"></div>
-            <div class="theme-swatch"        data-swatch="midnight" onclick="setTheme('midnight')" title="Midnight"></div>
-            <div class="theme-swatch"        data-swatch="ocean"   onclick="setTheme('ocean')"    title="Ocean"></div>
+            <div class="theme-swatch active" data-swatch="dark"    onclick="setTheme('dark')"     title="Slate"></div>
+            <div class="theme-swatch"        data-swatch="light"   onclick="setTheme('light')"    title="Cream"></div>
+            <div class="theme-swatch"        data-swatch="midnight" onclick="setTheme('midnight')" title="Forest"></div>
+            <div class="theme-swatch"        data-swatch="ocean"   onclick="setTheme('ocean')"    title="Sand"></div>
         </div>
 
         <div class="sidebar-header">
             <div class="sidebar-brand">
                 <div class="brand-icon">✦</div>
                 <div>
-                    <div class="brand-name">Claude AI</div>
-                    <div class="brand-sub">Powered by Anthropic</div>
+                    <div class="brand-name" id="sidebar-brand-name">
+                        @if($chatSession->ai_provider === 'gemini') Gemini AI
+                        @elseif($chatSession->ai_provider === 'groq') Groq AI
+                        @else Claude AI
+                        @endif
+                    </div>
+                    <div class="brand-sub" id="sidebar-brand-sub">
+                        @if($chatSession->ai_provider === 'gemini') Powered by Google
+                        @elseif($chatSession->ai_provider === 'groq') Powered by Groq
+                        @else Powered by Anthropic
+                        @endif
+                    </div>
                 </div>
             </div>
 
@@ -1476,8 +1493,8 @@
                         <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
                     </svg>
                     <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1">{{ Str::limit($session->title, 24) }}</span>
-                    <span class="session-provider-badge {{ $session->ai_provider === 'gemini' ? 'badge-gemini' : 'badge-claude' }}">
-                        {{ $session->ai_provider === 'gemini' ? 'Gemini' : 'Claude' }}
+                    <span class="session-provider-badge {{ $session->ai_provider === 'gemini' ? 'badge-gemini' : ($session->ai_provider === 'groq' ? 'badge-groq' : 'badge-claude') }}">
+                        {{ $session->ai_provider === 'gemini' ? 'Gemini' : ($session->ai_provider === 'groq' ? 'Groq' : 'Claude') }}
                     </span>
                 </a>
             @endforeach
@@ -1678,7 +1695,7 @@
                 <div class="model-pills">
                     <button type="button"
                         id="pill-claude"
-                        class="model-pill {{ $chatSession->ai_provider !== 'gemini' ? 'active-claude' : '' }}"
+                        class="model-pill {{ $chatSession->ai_provider === 'claude' ? 'active-claude' : '' }}"
                         onclick="switchModel('claude')">
                         🧠 Claude
                     </button>
@@ -1687,6 +1704,12 @@
                         class="model-pill {{ $chatSession->ai_provider === 'gemini' ? 'active-gemini' : '' }}"
                         onclick="switchModel('gemini')">
                         🌟 Gemini
+                    </button>
+                    <button type="button"
+                        id="pill-groq"
+                        class="model-pill {{ $chatSession->ai_provider === 'groq' ? 'active-groq' : '' }}"
+                        onclick="switchModel('groq')">
+                        🌀 Groq
                     </button>
                 </div>
             </div>
@@ -1715,6 +1738,14 @@
                 <div class="provider-option-icon">🌟</div>
                 <div class="provider-option-name">Gemini</div>
                 <div class="provider-option-desc">Google's Gemini model. Excellent for multimodal tasks &amp; large context.</div>
+            </button>
+            <button type="button" class="provider-option" onclick="startChat('groq')" style="grid-column:1/-1;flex-direction:row;align-items:center;gap:14px;">
+                <div class="provider-option-icon">⚡</div>
+                <div style="flex:1;text-align:left">
+                    <div class="provider-option-name">Groq</div>
+                    <div class="provider-option-desc">Ultra-fast LLaMA inference via Groq's LPU. Best for quick responses &amp; low latency.</div>
+                </div>
+                <span style="font-size:10px;padding:3px 8px;border-radius:20px;background:rgba(249,115,22,0.15);color:#fb923c;border:1px solid rgba(249,115,22,0.3);font-weight:600;white-space:nowrap;">⚡ Fastest</span>
             </button>
         </div>
     </div>
@@ -2228,8 +2259,10 @@
 
         const pillClaude = document.getElementById('pill-claude');
         const pillGemini = document.getElementById('pill-gemini');
+        const pillGroq = document.getElementById('pill-groq');
         pillClaude.classList.add('switching');
         pillGemini.classList.add('switching');
+        pillGroq.classList.add('switching');
 
         try {
             const res = await fetch(UPDATE_PROVIDER_URL, {
@@ -2249,17 +2282,26 @@
             // Update pills
             pillClaude.className = 'model-pill' + (provider === 'claude' ? ' active-claude' : '');
             pillGemini.className = 'model-pill' + (provider === 'gemini' ? ' active-gemini' : '');
+            pillGroq.className = 'model-pill' + (provider === 'groq' ? ' active-groq' : '');
 
             // Update header subtitle
             const subtitle = document.querySelector('.chat-subtitle');
             if (subtitle) {
                 subtitle.innerHTML = provider === 'gemini'
                     ? '<span title="Using Google Gemini">🌟 Gemini</span> &middot; AI Assistant'
-                    : '<span title="Using Claude via AWS Bedrock">🧠 Claude</span> &middot; AI Assistant';
+                    : provider === 'groq'
+                        ? '<span title="Using Groq">🌀 Groq</span> &middot; AI Assistant'
+                        : '<span title="Using Claude via AWS Bedrock">🧠 Claude</span> &middot; AI Assistant';
             }
 
+            // Update sidebar brand
+            const brandName = document.getElementById('sidebar-brand-name');
+            const brandSub  = document.getElementById('sidebar-brand-sub');
+            if (brandName) brandName.textContent = provider === 'gemini' ? 'Gemini AI' : provider === 'groq' ? 'Groq AI' : 'Claude AI';
+            if (brandSub)  brandSub.textContent  = provider === 'gemini' ? 'Powered by Google' : provider === 'groq' ? 'Powered by Groq' : 'Powered by Anthropic';
+
             // Update textarea placeholder and footer
-            const providerName = provider === 'gemini' ? 'Gemini' : 'Claude';
+            const providerName = provider === 'gemini' ? 'Gemini' : provider === 'groq' ? 'Groq' : 'Claude';
             input.placeholder = `Message ${providerName}…`;
             const footer = document.getElementById('input-footer');
             if (footer) footer.textContent = `${providerName} can make mistakes. Consider checking important information.`;
@@ -2268,14 +2310,15 @@
             const activeBadge = document.querySelector('.session-item.active .session-provider-badge');
             if (activeBadge) {
                 activeBadge.textContent = providerName;
-                activeBadge.className = 'session-provider-badge ' + (provider === 'gemini' ? 'badge-gemini' : 'badge-claude');
+                activeBadge.className = 'session-provider-badge ' + (provider === 'gemini' ? 'badge-gemini' : provider === 'groq' ? 'badge-groq' : 'badge-claude');
             }
 
-        } catch {
+        } catch (e) {
             showError('Failed to switch model. Please try again.');
         } finally {
             pillClaude.classList.remove('switching');
             pillGemini.classList.remove('switching');
+            pillGroq.classList.remove('switching');
         }
     }
 
@@ -2398,7 +2441,7 @@
             btn.textContent = 'Saved ✓';
             setTimeout(() => { btn.textContent = orig; btn.disabled = false; closeMemoryModal(); }, 1000);
 
-        } catch {
+        } catch (e) {
             btn.textContent = orig;
             btn.disabled = false;
             showError('Failed to save memory. Please try again.');
